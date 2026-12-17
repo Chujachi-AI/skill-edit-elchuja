@@ -1,0 +1,290 @@
+{
+ "_nota": "Ejemplo con la estructura del formato (28 planos + loop = 298 cuadros = 9.93 s a 30 fps). Cambia rutas, «in» y textos. Las claves que empiezan con _ son notas y se ignoran.",
+ "output": "salida/mi_edit_titulo.mp4",
+ "work_dir": "salida/_trabajo",
+ "size": [
+  3840,
+  2160
+ ],
+ "fps": 30,
+ "title": {
+  "left": "WINTER.",
+  "center": "Los Cabos",
+  "right": "EDITION.",
+  "handle": "by @tuusuario",
+  "ghost": "GDL.",
+  "accent_color": [
+   225,
+   30,
+   40
+  ]
+ },
+ "fonts": {
+  "display": "fuentes/TuDisplay-ExtraBold.ttf",
+  "italic": "fuentes/TuSerif-BoldItalic.ttf",
+  "italic_shear": 0.0
+ },
+ "song": {
+  "path": "musica/cancion.mp3",
+  "start": 30.0,
+  "intro_until": 2.4,
+  "intro_db": -10,
+  "intro_lowpass_hz": 900,
+  "loop_crossfade": 0.3,
+  "bpm": 125,
+  "beat_offset": 0.0
+ },
+ "sfx": {
+  "whoosh": "synth",
+  "impact": "synth",
+  "click": "synth",
+  "pop": "synth"
+ },
+ "sfx_db": {
+  "whoosh": -15,
+  "impact": -12,
+  "click": -18,
+  "pop": -16
+ },
+ "color": {
+  "target_mid": 0.4,
+  "saturation": 1.05,
+  "warmth": 0.0,
+  "skin_fix": true,
+  "lips_fix": 0.0
+ },
+ "silhouettes": "auto",
+ "loop": {
+  "frames": 21
+ },
+ "reference_frame": null,
+ "clips": [
+  {
+   "id": "A",
+   "path": "clips/01.mov",
+   "in": 1.0,
+   "frames": 13,
+   "out": "blocks",
+   "_que": "llegada: 2 personas se saludan, cuerpo entero (este clip también cierra el loop)"
+  },
+  {
+   "id": "B",
+   "path": "clips/02.mov",
+   "in": 0.5,
+   "frames": 14,
+   "out": "blocks",
+   "silhouette": "in",
+   "_que": "de espaldas caminando (palmeras, sendero)"
+  },
+  {
+   "id": "C",
+   "path": "clips/03.mov",
+   "in": 0.5,
+   "frames": 15,
+   "out": "blocks",
+   "_que": "caminando hacia cámara"
+  },
+  {
+   "id": "D",
+   "path": "clips/04.mov",
+   "in": 0.5,
+   "frames": 13,
+   "out": "blocks",
+   "silhouette": "in",
+   "_que": "siguiendo de espaldas (pasillo, escalera)"
+  },
+  {
+   "id": "E",
+   "path": "clips/05.mov",
+   "in": 0.5,
+   "frames": 26,
+   "out": "blocks",
+   "_que": "de frente con los brazos abiertos (playa, proa)"
+  },
+  {
+   "id": "F",
+   "path": "clips/06.mov",
+   "in": 0.5,
+   "frames": 23,
+   "out": "window",
+   "_que": "bajando una escalera de frente"
+  },
+  {
+   "id": "G",
+   "path": "clips/07.mov",
+   "in": 0.5,
+   "frames": 25,
+   "out": "blocks",
+   "silhouette": "in",
+   "_que": "plano sin persona que pasa (barco, coche)"
+  },
+  {
+   "id": "H",
+   "path": "clips/08.mov",
+   "in": 0.5,
+   "frames": 14,
+   "out": "whip",
+   "_que": "POV o persona girando: da el barrido"
+  },
+  {
+   "id": "I1",
+   "path": "clips/09.mov",
+   "in": 0.5,
+   "frames": 22,
+   "out": "cut",
+   "_que": "lugar icónico con amigo señalando"
+  },
+  {
+   "id": "I2",
+   "path": "clips/10.mov",
+   "in": 0.5,
+   "frames": 15,
+   "out": "cut",
+   "_que": "mismo lugar, jump cut: viene a cámara sonriendo"
+  },
+  {
+   "id": "J",
+   "path": "clips/11.mov",
+   "in": 0.5,
+   "frames": 15,
+   "out": "light",
+   "_que": "alguien señala el paisaje (silueta del brazo)"
+  },
+  {
+   "id": "K",
+   "path": "clips/12.mov",
+   "in": 0.5,
+   "frames": 6,
+   "out": "whip",
+   "_que": "contrapicado: palmeras/árboles"
+  },
+  {
+   "id": "L",
+   "path": "clips/13.mov",
+   "in": 0.5,
+   "frames": 5,
+   "out": "cut",
+   "_que": "contrapicado: torre/poste"
+  },
+  {
+   "id": "M",
+   "path": "clips/14.mov",
+   "in": 0.5,
+   "frames": 8,
+   "out": "cut",
+   "_que": "monumento o arco"
+  },
+  {
+   "id": "N",
+   "path": "clips/15.mov",
+   "in": 0.5,
+   "frames": 8,
+   "out": "cut",
+   "_que": "persona en ventana o a contraluz"
+  },
+  {
+   "id": "O",
+   "path": "clips/16.mov",
+   "in": 0.5,
+   "frames": 13,
+   "out": "cut",
+   "_que": "dos de espaldas caminando"
+  },
+  {
+   "id": "P",
+   "path": "clips/17.mov",
+   "in": 0.5,
+   "frames": 8,
+   "out": "cut",
+   "_que": "letrero o neón"
+  },
+  {
+   "id": "Q",
+   "path": "clips/18.mov",
+   "in": 0.5,
+   "frames": 4,
+   "out": "cut",
+   "_que": "ráfaga: pies/POV"
+  },
+  {
+   "id": "R",
+   "path": "clips/19.mov",
+   "in": 0.5,
+   "frames": 3,
+   "out": "cut",
+   "_que": "ráfaga: subiendo escalones"
+  },
+  {
+   "id": "S",
+   "path": "clips/20.mov",
+   "in": 0.5,
+   "frames": 2,
+   "out": "cut",
+   "_que": "ráfaga: detalle"
+  },
+  {
+   "id": "T",
+   "path": "clips/21.mov",
+   "in": 0.5,
+   "frames": 3,
+   "out": "cut",
+   "_que": "ráfaga: arco de cerca"
+  },
+  {
+   "id": "U",
+   "path": "clips/22.mov",
+   "in": 0.5,
+   "frames": 4,
+   "out": "cut",
+   "_que": "ráfaga: techo/lámparas"
+  },
+  {
+   "id": "V",
+   "path": "clips/23.mov",
+   "in": 0.5,
+   "frames": 3,
+   "out": "cut",
+   "_que": "ráfaga: calle"
+  },
+  {
+   "id": "W",
+   "path": "clips/24.mov",
+   "in": 0.5,
+   "frames": 2,
+   "out": "cut",
+   "_que": "ráfaga: contrapicado"
+  },
+  {
+   "id": "X",
+   "path": "clips/25.mov",
+   "in": 0.5,
+   "frames": 2,
+   "out": "cut",
+   "_que": "ráfaga: neón"
+  },
+  {
+   "id": "Y",
+   "path": "clips/26.mov",
+   "in": 0.5,
+   "frames": 2,
+   "out": "cut",
+   "_que": "ráfaga: amigos jugando"
+  },
+  {
+   "id": "Z",
+   "path": "clips/27.mov",
+   "in": 0.5,
+   "frames": 3,
+   "out": "cut",
+   "_que": "ráfaga: comida desde arriba"
+  },
+  {
+   "id": "AA",
+   "path": "clips/28.mov",
+   "in": 0.5,
+   "frames": 6,
+   "out": "flash",
+   "_que": "letrero o sol: se quema a blanco y corta al loop"
+  }
+ ]
+}
